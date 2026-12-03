@@ -3,7 +3,7 @@ const myName = "Raj";
 let myAge = 18;
 const branch = "CSE (AI & ML)";
 const year = "1st Year";
-let city = "Delhi";
+let city = "Bengaluru";
 let hobby = "gaming and listening to music";
 let isFirstTimeCoding = true;
 
@@ -91,7 +91,7 @@ console.log("10:", undefined + 1);
 console.log("11:", "" == 0);
 
 // 12. Predicted: true
-console.log("12:", Boolean("0"));
+console.log("12:", "0" == false);
 
 // 13. Predicted: true -> GOT WRONG (actual: false)
 // NaN is never equal to anything in JS, not even to another NaN.

@@ -6,8 +6,8 @@
 `var` is the old way of creating variables in JavaScript. We don't use it much anymore because it can cause confusing bugs. Even if you declare a `var` inside an `if` block or a loop, it can still be accessed outside that block. It also lets you declare the same variable name again without giving any error.
 
 ```js
-var city = "Delhi";
-var city = "Mumbai"; // no error, it just overwrites the value
+var city = "Bengaluru";
+var city = "Mysuru"; // no error, it just overwrites the value
 console.log(city);
 ```
 
